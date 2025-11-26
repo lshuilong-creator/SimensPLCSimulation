@@ -1,0 +1,30 @@
+{
+  "server_port": 102,
+  "rack": 0,
+  "slot": 1,
+  "addresses": [
+    {
+      "address": "DB13.DBD690",
+      "default_value": 100,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null
+    },
+    {
+      "address": "DB1.DBW0",
+      "default_value": 200,
+      "auto_write": true,
+      "write_interval": 5,
+      "write_value": 500,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null
+    }
+  ]
+}
+

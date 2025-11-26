@@ -1,0 +1,130 @@
+{
+  "addresses": [
+    {
+      "address": "DB27.DBW0",
+      "default_value": 1,
+      "auto_write": false,
+      "write_interval": 3,
+      "write_value": 1,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": 1764135839.9254196,
+      "last_clear_time": null,
+      "display_type": "Integer",
+      "initial_value": 2
+    },
+    {
+      "address": "DB27.DBB6[31]",
+      "initial_value": "1234567890",
+      "auto_write": false,
+      "write_interval": 1,
+      "write_value": "2",
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": 1764123317.1581569,
+      "last_clear_time": null,
+      "display_type": "String",
+      "string_length": 31
+    },
+    {
+      "address": "DB27.DBW512",
+      "initial_value": 1,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "整数"
+    },
+    {
+      "address": "DB27.DBD62",
+      "initial_value": 1.1,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "浮点"
+    },
+    {
+      "address": "DB27.DBD142",
+      "initial_value": 10.0,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "浮点"
+    },
+    {
+      "address": "DB27.DBD222",
+      "initial_value": 1.0,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "浮点"
+    },
+    {
+      "address": "DB27.DBW302",
+      "initial_value": 1,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "整数"
+    },
+    {
+      "address": "DB27.DBW516",
+      "initial_value": 1,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "整数"
+    },
+    {
+      "address": "DB27.DBW2",
+      "initial_value": 1,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "整数"
+    },
+    {
+      "address": "DB27.DBW4",
+      "initial_value": 0,
+      "auto_write": false,
+      "write_interval": 0,
+      "write_value": null,
+      "auto_clear": false,
+      "clear_interval": 0,
+      "last_write_time": null,
+      "last_clear_time": null,
+      "display_type": "整数"
+    }
+  ],
+  "server_port": 102,
+  "rack": 0,
+  "slot": 1,
+  "language": "zh_CN"
+}
